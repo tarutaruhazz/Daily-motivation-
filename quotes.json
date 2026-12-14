@@ -71,4 +71,156 @@
     "sourceLabel": "Interview with Gerald Donaldson, 1990",
     "status": "recorded"
   }
+  
+[
+  {
+    "id": "jordan-aggressive",
+    "quote": "Stay aggressive.",
+    "translation": "常に攻め続けろ。",
+    "person": "Michael Jordan",
+    "sport": "Basketball",
+    "country": "USA",
+    "year": "2003",
+    "source": "https://www.latimes.com/archives/la-xpm-2003-feb-24-sp-adande24-story.html",
+    "sourceLabel": "Los Angeles Times, February 24, 2003",
+    "status": "verified"
+  },
+  {
+    "id": "jordan-prayed",
+    "quote": "I didn't look at the ball at all. I just prayed.",
+    "translation": "ボールはまったく見なかった。ただ祈った。",
+    "person": "Michael Jordan",
+    "sport": "Basketball",
+    "country": "USA",
+    "year": "1982",
+    "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unc.sidearmsports.com/documents/2022/12/7/2002-03_Media_Guide.pdf",
+    "sourceLabel": "Sports Illustrated, April 5, 1982, reproduced in UNC Media Guide",
+    "status": "verified"
+  },
+  {
+    "id": "jordan-five",
+    "quote": "There's something about 5 that beats 3.",
+    "translation": "5という数字には、3を上回る何かがある。",
+    "person": "Michael Jordan",
+    "sport": "Basketball",
+    "country": "USA",
+    "year": "2017",
+    "source": "https://www.nba.com/news/michael-jordan-ranks-kobe-bryant-ahead-lebron-james",
+    "sourceLabel": "NBA.com, August 2, 2017",
+    "status": "verified"
+  },
+  {
+    "id": "kobe-role-model",
+    "quote": "I'm going to make mistakes and I would like the kids to learn from them.",
+    "translation": "自分も間違いを犯す。その経験から子どもたちに学んでほしい。",
+    "person": "Kobe Bryant",
+    "sport": "Basketball",
+    "country": "USA",
+    "year": "2001",
+    "source": "https://www.cbsnews.com/news/kobe-bryant-60-minutes-2022-01-26/",
+    "sourceLabel": "CBS News, 60 Minutes interview, 2001",
+    "status": "verified"
+  },
+  {
+    "id": "kobe-compete",
+    "quote": "When I play, I compete.",
+    "translation": "プレーするとき、僕は本気で勝負する。",
+    "person": "Kobe Bryant",
+    "sport": "Basketball",
+    "country": "USA",
+    "year": "2016",
+    "source": "https://view.ceros.com/players-tribune/legend-of-kobe-bryant",
+    "sourceLabel": "The Players' Tribune, Kobe Bryant, 2016",
+    "status": "verified"
+  }
+
+,
+{
+  "id": "kareem-effort-control",
+  "quote": "The only thing you have control over is your effort and then the effort of your group, your team.",
+  "translation": "自分がコントロールできる唯一のものは、自分自身の努力、そして仲間やチーム全体の努力だ。",
+  "person": "Kareem Abdul-Jabbar",
+  "sport": "Basketball",
+  "country": "USA",
+  "year": "2007",
+  "source": "https://achievement.org/achiever/kareem-abdul-jabbar/",
+  "sourceLabel": "Academy of Achievement, Presidential Medal of Freedom interview, January 18, 2007",
+  "status": "verified"
+},
+{
+  "id": "russell-children",
+  "quote": "Play like children without being childish.",
+  "translation": "子どものように遊べ。ただし、子どもじみてはいけない。",
+  "person": "Bill Russell",
+  "sport": "Basketball",
+  "country": "USA",
+  "year": "2013",
+  "source": "https://tile.loc.gov/storage-services/service/afc/afc2010039/afc2010039_crhp0088_Russell_transcript/afc2010039_crhp0088_Russell_transcript.pdf",
+  "sourceLabel": "Library of Congress, Civil Rights History Project interview, May 13, 2013",
+  "status": "verified"
+},
+{
+  "id": "kobe-job-finished",
+  "quote": "The job's not finished. Is the job finished? I don't think so.",
+  "translation": "まだ仕事は終わっていない。終わったのか？ いや、そうは思わない。",
+  "person": "Kobe Bryant",
+  "sport": "Basketball",
+  "country": "USA",
+  "year": "2009",
+  "source": "https://www.independent.co.uk/sport/general/others/basketball-america-entranced-by-the-life-of-bryant-1700929.html",
+  "sourceLabel": "The Independent, June 10, 2009, NBA Finals press conference",
+  "status": "verified"
+}
+
+,
+{
+  "id": "max-improve",
+  "quote": "Try to always improve myself, every single year.",
+  "translation": "毎年、常に自分自身を向上させようとする。",
+  "person": "Max Verstappen",
+  "sport": "Motorsport",
+  "country": "Netherlands",
+  "year": "2025",
+  "source": "https://news.verstappen.com/en/article/5709",
+  "sourceLabel": "Max pre-season interview, February 17, 2025",
+  "status": "verified"
+},
+{
+  "id": "max-limit",
+  "quote": "I know on track if you want to win, if you want to be a champion, you do need to be on the limit.",
+  "translation": "勝ちたいなら、チャンピオンになりたいなら、コース上では限界を攻めなければならない。",
+  "person": "Max Verstappen",
+  "sport": "Motorsport",
+  "country": "Netherlands",
+  "year": "2024",
+  "source": "https://bbc.com.im/sport/formula1/articles/c0mz20v07pmo",
+  "sourceLabel": "BBC Sport, November 21, 2024",
+  "status": "verified"
+},
+{
+  "id": "max-hungry",
+  "quote": "I'm hungry.",
+  "translation": "まだまだ勝利への意欲は尽きていない。",
+  "person": "Max Verstappen",
+  "sport": "Motorsport",
+  "country": "Netherlands",
+  "year": "2024",
+  "source": "https://www.formula1.com/en/latest/article/fia-post-race-press-conference-las-vegas-2024.2KTsB2stho1ZXWH5kIZgwe",
+  "sourceLabel": "FIA Post-Race Press Conference, Las Vegas GP, November 2024",
+  "status": "verified"
+},
+{
+  "id": "max-unemotional",
+  "quote": "You have to stay unemotional about it; if you let those things get to you, you'll start making mistakes.",
+  "translation": "感情的にならずにいることが大切だ。そうしたことに心を乱されれば、ミスにつながる。",
+  "person": "Max Verstappen",
+  "sport": "Motorsport",
+  "country": "Netherlands",
+  "year": "2024",
+  "source": "https://news.verstappen.com/en/article/5697/",
+  "sourceLabel": "Viaplay End-of-Year Interview, December 16, 2024",
+  "status": "verified"
+}
+
+
 ]
