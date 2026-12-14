@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600&display=swap');
+:root{color-scheme:light;--paper:#f6f6f2;--ink:#20211e;--muted:#777971;--line:#dedfd8;--accent:#6c806f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans","Noto Sans JP",sans-serif;min-height:100vh}
+button,select{font:inherit}
+.shell{width:min(100%,560px);min-height:100vh;margin:auto;padding:env(safe-area-inset-top) 26px calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.topbar{height:66px;display:flex;align-items:center;justify-content:space-between}
+.wordmark{font-size:20px;font-weight:700;letter-spacing:-1px;color:var(--ink);text-decoration:none}
+.wordmark span{color:var(--accent)}
+.icon-button{border:0;background:transparent;color:var(--ink);font-size:22px;padding:8px;cursor:pointer}
+.intro{padding:42px 0 30px}
+.eyebrow{font-size:10px;letter-spacing:2.1px;font-weight:700;color:var(--muted);margin:0 0 15px}
+h1{font-size:clamp(42px,12vw,62px);line-height:.98;letter-spacing:-3.2px;font-weight:500;margin:0}
+.subhead{font-family:"Noto Sans JP",sans-serif;color:var(--muted);font-size:12px;margin:18px 0 0}
+.filter-row{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:26px}
+.filter-row label{font-size:10px;letter-spacing:1.8px;font-weight:700;color:var(--muted)}
+select{border:0;background:transparent;color:var(--ink);font-size:12px;outline:none;max-width:65%;text-align:right}
+.quote-card{padding:28px 24px 23px;background:#fff;border:1px solid #ecece6;min-height:320px;display:flex;flex-direction:column;box-shadow:0 12px 36px rgba(30,32,24,.035)}
+.quote-mark{font-family:Georgia,serif;font-size:58px;line-height:.7;color:#a6b1a3;margin:0 0 18px}
+.quote-text{font-size:clamp(22px,6vw,30px);line-height:1.28;letter-spacing:-.8px;font-weight:500;margin:0}
+.translation{font-family:"Noto Sans JP",sans-serif;color:#686b64;font-size:13px;line-height:1.8;margin:18px 0 25px}
+.card-rule{height:1px;background:var(--line);margin-top:auto;margin-bottom:17px}
+.person{font-size:13px;font-weight:700;margin:0 0 5px}
+.meta{font-size:10px;letter-spacing:1px;color:var(--muted);margin:0 0 14px;text-transform:uppercase}
+.source-link{font-size:9px;letter-spacing:1.5px;color:var(--accent);font-weight:700;text-decoration:none;align-self:flex-start}
+.bottom{margin-top:auto;padding-top:28px;text-align:center}
+.small-note{font-size:10px;letter-spacing:1px;color:var(--muted);margin:0 0 16px}
+.text-button{border:0;background:transparent;color:var(--ink);font-size:11px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:8px}
+.disclaimer{font-family:"Noto Sans JP",sans-serif;font-size:9px;line-height:1.7;color:#96988f;margin:18px 0 0}
+.hidden{display:none!important}
+.scrim{position:fixed;inset:0;background:rgba(20,22,18,.28);z-index:5}
+.settings-panel{position:fixed;z-index:6;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,560px);background:#fff;border-radius:18px 18px 0 0;padding:26px 26px calc(28px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(0,0,0,.08)}
+.panel-head{display:flex;justify-content:space-between;align-items:flex-start}
+h2{font-size:25px;font-weight:500;letter-spacing:-1px;margin:0 0 22px}
+.setting-line{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.setting-line strong{font-size:13px}.setting-line p,.help-text{font-family:"Noto Sans JP",sans-serif;font-size:11px;color:var(--muted);line-height:1.8;margin:5px 0 0}
+.status{font-size:10px;color:var(--muted)}
+.primary-button{width:100%;border:0;background:var(--ink);color:#fff;padding:14px;margin:18px 0 10px;font-size:12px;cursor:pointer}
+@media(min-height:800px){.intro{padding-top:62px}.quote-card{min-height:360px}}

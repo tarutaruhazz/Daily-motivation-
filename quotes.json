@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ali-butterfly",
+    "quote": "Float like a butterfly, sting like a bee.",
+    "translation": "蝶のように舞い、蜂のように刺す。",
+    "person": "Muhammad Ali",
+    "sport": "Boxing",
+    "country": "USA",
+    "year": "1964",
+    "source": "https://graciousquotes.com/quotes-with-sources/muhammad-ali/",
+    "sourceLabel": "1964 weigh-in before the Sonny Liston fight",
+    "status": "verified"
+  },
+  {
+    "id": "ali-risk",
+    "quote": "He who is not courageous enough to take risks will accomplish nothing in life.",
+    "translation": "リスクを取る勇気がなければ、人生で何も成し遂げられない。",
+    "person": "Muhammad Ali",
+    "sport": "Boxing",
+    "country": "USA",
+    "year": "1977",
+    "source": "https://quoteinvestigator.com/2019/06/23/risks/",
+    "sourceLabel": "Fort Lauderdale News, 14 April 1977; later appearances also traced",
+    "status": "verified"
+  },
+  {
+    "id": "senna-rain",
+    "quote": "Every time it rains people say: ‘Ah, Ayrton’s already won.’ And it isn’t like that.",
+    "translation": "雨が降るたびに『アイルトンはもう勝った』と言われる。でも、そんな簡単なものではない。",
+    "person": "Ayrton Senna",
+    "sport": "Motorsport",
+    "country": "Brazil",
+    "year": "1986",
+    "source": "https://ayrton-senna.com/quotes/",
+    "sourceLabel": "Roda Viva, TV Cultura, 15 December 1986 (excerpt)",
+    "status": "recorded"
+  },
+  {
+    "id": "senna-push",
+    "quote": "The problem is to judge how hard you can push early on.",
+    "translation": "序盤にどこまで攻めるべきかを見極めることが難しい。",
+    "person": "Ayrton Senna",
+    "sport": "Motorsport",
+    "country": "Brazil",
+    "year": "1989",
+    "source": "https://ayrton-senna.com/quotes/",
+    "sourceLabel": "After the Belgian Grand Prix, Spa, 27 August 1989",
+    "status": "recorded"
+  },
+  {
+    "id": "senna-team",
+    "quote": "There’s no individual merit in Formula 1. The merit belongs to a team.",
+    "translation": "F1に個人だけの功績はない。功績はチームにある。",
+    "person": "Ayrton Senna",
+    "sport": "Motorsport",
+    "country": "Brazil",
+    "year": "1986",
+    "source": "https://ayrton-senna.com/quotes/",
+    "sourceLabel": "Roda Viva, TV Cultura, 15 December 1986 (excerpt)",
+    "status": "recorded"
+  },
+  {
+    "id": "senna-intense",
+    "quote": "I am intense about everything I do.",
+    "translation": "自分が取り組むことすべてに、全力で向き合う。",
+    "person": "Ayrton Senna",
+    "sport": "Motorsport",
+    "country": "Brazil",
+    "year": "1990",
+    "source": "https://ayrton-senna.com/quotes/",
+    "sourceLabel": "Interview with Gerald Donaldson, 1990",
+    "status": "recorded"
+  }
+]
